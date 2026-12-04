@@ -1,7 +1,7 @@
 ---
-
-## week-of: 2026-12-04
+week-of: 2026-12-04
 published-by: alarsh@axon.com
+---
 
 # Program changes
 

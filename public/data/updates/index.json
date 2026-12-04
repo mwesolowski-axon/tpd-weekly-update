@@ -1,6 +1,13 @@
 {
   "updates": [
     {
+      "id": "2026-12-04",
+      "weekOf": "2026-12-04",
+      "title": "Axon Weekly Update",
+      "publishedAt": "2026-12-04T21:49:31.039Z",
+      "publishedBy": "alarsh@axon.com"
+    },
+    {
       "id": "2026-11-27",
       "weekOf": "2026-11-27",
       "title": "Axon Weekly Update",

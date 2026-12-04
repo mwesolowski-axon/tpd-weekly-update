@@ -1,0 +1,109 @@
+{
+  "id": "2026-12-04",
+  "weekOf": "2026-12-04",
+  "title": "Axon Weekly Update",
+  "publishedAt": "2026-12-04T21:49:31.039Z",
+  "publishedBy": "alarsh@axon.com",
+  "sections": [
+    {
+      "id": "a70b1ed5-745c-4167-a1da-dbbdcfb135a0",
+      "title": "Program changes",
+      "subsections": [
+        {
+          "id": "a4bb7263-4827-4aa1-bc74-eeae9699c66a",
+          "title": "",
+          "bullets": [
+            {
+              "id": "a53f0021-a768-4a62-8443-3ccf152c62d7",
+              "content": "<p>South Tucson PD Supervisor Investigator team created in Records</p>"
+            },
+            {
+              "id": "b1b212c9-7fd9-4c94-83a6-4e8210626f45",
+              "content": "<p>Updated changes to the Child Fatality form in Training</p>"
+            },
+            {
+              "id": "2f63dc8d-4336-42aa-ad39-190bf39c5b26",
+              "content": "<p>Added Mexico to License Plate State in the Property section to match the Vehicle Section in the Incident form</p>"
+            },
+            {
+              "id": "ceb692ff-2502-4c7b-a797-9d199c384ffe",
+              "content": "<p>Following charges added or updated in the MCT. 13-1204A6, 28-701.02A2 (M3), 13-2506A1 (M1), 13-1204A6 (M1), 13-2921A (M1) (DV), 13-2904A1 (M1), 13-1805A1, 13-3406A1, 13-1502A1 (M3), 13-3415A (M1), 13-1203A3 (M3) (DV), 13-2907.01 (M1), 13-2412A (M2), 13-2904A3 (M1) (DV), 13-1202A1 (M1) (DV), 13-2506A1(M1)</p>"
+            },
+            {
+              "id": "839c3fc7-88ea-47cf-ac30-36ce183377e2",
+              "content": "<p>Turned on Enhanced Flag Management and Case Task Ordering feature flags in Training for Release Review</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ea421690-c35a-4fe4-9b78-9dfdbdb6d068",
+      "title": "Data Store",
+      "subsections": [
+        {
+          "id": "23a8d907-47f3-4b80-bbe4-43c8496a52e7",
+          "title": "",
+          "bullets": [
+            {
+              "id": "9bc2520d-45d1-418e-bebc-bff1abc0c5f7",
+              "content": "<p>No New Update</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9dd240e9-6870-414c-b497-7f67ae155ae8",
+      "title": "Integrations/Conversions",
+      "subsections": [
+        {
+          "id": "7b786432-9cb7-4915-a4f4-93fe26ce6ce4",
+          "title": "Warrants",
+          "bullets": [
+            {
+              "id": "41734ae6-9844-499a-b950-c19aaea800d7",
+              "content": "<p>No New Update</p>"
+            }
+          ]
+        },
+        {
+          "id": "2c7c6fa2-8f8c-4f9a-9198-10b46875b2d2",
+          "title": "ATF/NESS Import",
+          "bullets": [
+            {
+              "id": "3ab3bb6b-09fc-4ab5-afb1-1ad5bc999bc8",
+              "content": "<p>No New Update</p>"
+            }
+          ]
+        },
+        {
+          "id": "3792a2a9-a9e3-4d74-b389-1fe14c71daab",
+          "title": "Standards",
+          "bullets": [
+            {
+              "id": "64db652b-486c-4ad6-ae2a-8157af7ad40d",
+              "content": "<p>UAT tentatively scheduled for Dec 14 and 15th - waiting on confirmation from agency leadership</p>"
+            },
+            {
+              "id": "86b0d14d-fd5a-4eea-9e75-d76529113d4e",
+              "content": "<p>Command Hierarchy changes idenfitied specifically around Force Review Unit</p>"
+            },
+            {
+              "id": "b75352dc-0669-4bd8-9e25-e9d489b0e433",
+              "content": "<p>Scheduling meeting with Traffic to review the Vehicle Collison form as well as go over workflows and permissions</p>"
+            },
+            {
+              "id": "982e7624-806a-4f64-8926-62db99d2b646",
+              "content": "<p>Need to meet with OPS to finalize up Admin Inspection and Civilian Compliant form and review workflows and permissions</p>"
+            },
+            {
+              "id": "efd50379-3c14-4c82-906c-4c86a5ce1d59",
+              "content": "<p>UAT scenarios received and being reviewed to implement into our UAT testing</p>"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
