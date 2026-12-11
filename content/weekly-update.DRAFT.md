@@ -34,7 +34,7 @@ published-by: mwesolowski@axon.com
 
 ## Standards
 
-- UAT scheduled for Dec 14 and 15th - waiting on confirmation from agency leadership
+- UAT scheduled for Dec 14 and 15th.
 
 - Command Hierarchy changes identified specifically around Force Review Unit
 

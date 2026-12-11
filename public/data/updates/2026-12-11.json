@@ -2,31 +2,31 @@
   "id": "2026-12-11",
   "weekOf": "2026-12-11",
   "title": "Axon Weekly Update",
-  "publishedAt": "2026-12-11T23:56:42.373Z",
+  "publishedAt": "2026-12-11T23:58:06.125Z",
   "publishedBy": "mwesolowski@axon.com",
   "sections": [
     {
-      "id": "2f3cf19b-34ca-46c4-b9a1-7c2b7f36a449",
+      "id": "23c35c49-2cae-4130-b32e-d39407fb0a44",
       "title": "Program changes",
       "subsections": [
         {
-          "id": "3b7e61e6-a30b-4431-b533-3557bae6c49a",
+          "id": "bcc74206-ce62-4cb1-be2e-23369015f98d",
           "title": "Training",
           "bullets": [
             {
-              "id": "a050d2df-b0be-44a9-bfec-fc2bae0850ea",
+              "id": "f523f652-5c1e-489a-8fa3-9a1f6d9a73f3",
               "content": "<p>Enabled Clickable Hyperlinks in Description, String, and TextArea Fields</p>"
             },
             {
-              "id": "a8455c61-ca06-430a-87eb-50c76cf34b3f",
+              "id": "73928b2f-c89e-4738-8387-0b3f15fb7a40",
               "content": "<p>Property Module</p><ul><li>Enabled RMS Mobile Property Module</li><li>Enabled the ability to intake Property items for TRAINING only via the Axon Mobile App. Should not impact Production Property process</li><li>Enabled ability to split property and track chain of custody for original and child items</li></ul>"
             },
             {
-              "id": "4366cc6e-4e3f-4695-9ae6-430369721f91",
+              "id": "032c8d58-765d-47c4-bf30-ac2882107826",
               "content": "<p>GeoCoordinate Locations</p><ul><li>Ability to pin on the map for rural locations, mile markers etc.</li></ul>"
             },
             {
-              "id": "1431aba8-b18c-486c-a66a-1fb25b350ae6",
+              "id": "78ecd01b-e2a7-481b-a373-019becc6f10d",
               "content": "<p>Case task Ordering</p><ul><li>Unused in Records, but will be used to some degree in Standards.</li></ul>"
             }
           ]
@@ -34,15 +34,15 @@
       ]
     },
     {
-      "id": "47ceb606-f086-4b43-9235-982cfc659e19",
+      "id": "8152e343-1a16-44dc-805d-0f09a8da3b5f",
       "title": "Data Store",
       "subsections": [
         {
-          "id": "9597e041-66a0-4b79-a9bd-1e962c98e1da",
+          "id": "aca830e1-4d56-4f56-b270-6e1569485602",
           "title": "",
           "bullets": [
             {
-              "id": "506d8cfe-c724-4ab6-a27c-2ecb7ca60643",
+              "id": "67cfac94-49ca-4eb6-932d-4b93749fc1f5",
               "content": "<p>No New Update</p>"
             }
           ]
@@ -50,47 +50,47 @@
       ]
     },
     {
-      "id": "b9252d94-8bcc-40b3-8614-4ef0ae70b681",
+      "id": "f418c2a0-9065-4482-a2e1-43063a80322f",
       "title": "Integrations/Conversions",
       "subsections": [
         {
-          "id": "cda79406-b055-4c91-ba43-ef2a39b566b5",
+          "id": "c1c537fb-9583-4122-81b0-ffa94fc9aeb1",
           "title": "Warrants",
           "bullets": [
             {
-              "id": "c6bd119b-3ad9-4237-a0ec-52108a31ab56",
+              "id": "f8ed1683-afbe-4529-87e0-dfa41bd90153",
               "content": "<p>No New Update</p>"
             }
           ]
         },
         {
-          "id": "12eb323e-2b5c-4b5d-9ad0-e7022c2c6034",
+          "id": "417397dc-9c01-4426-b630-7f72e7753cc6",
           "title": "ATF/NESS Import",
           "bullets": [
             {
-              "id": "25df2158-eb39-497a-a2d9-90882578ca5c",
+              "id": "0c030e64-f6bc-4bed-b192-78689a741c51",
               "content": "<p>No New Update</p>"
             }
           ]
         },
         {
-          "id": "d85c0afb-f9f8-4206-8a84-f44274f0e5e0",
+          "id": "bffa36a1-5092-428d-95c1-44768719e7e8",
           "title": "Standards",
           "bullets": [
             {
-              "id": "e90be165-9799-4a66-a90f-0afea4776a45",
-              "content": "<p>UAT scheduled for Dec 14 and 15th - waiting on confirmation from agency leadership</p>"
+              "id": "ee05aea4-8097-4177-ba4f-cb1864b11017",
+              "content": "<p>UAT scheduled for Dec 14 and 15th.</p>"
             },
             {
-              "id": "0d0d435a-5685-4a8e-a5ec-ccad0ff75d0e",
+              "id": "42445c8b-1efc-40af-9926-18dced5485fb",
               "content": "<p>Command Hierarchy changes identified specifically around Force Review Unit</p>"
             },
             {
-              "id": "7184f8e5-8eab-471f-b3b0-e33535fb5fa7",
+              "id": "5f2ea946-47e8-44f4-b68c-9488a7acb9c0",
               "content": "<p>Scheduling meeting with Traffic to review the Vehicle Collision form as well as go over workflows and permissions</p>"
             },
             {
-              "id": "245714a3-0e76-42df-a088-18c323ab8cd3",
+              "id": "0f18389a-20e6-4744-8c9d-dbc79cf476a0",
               "content": "<p>Need to meet with OPS to finalize up Admin Inspection and Civilian Complaint form and review workflows and permissions</p>"
             }
           ]
