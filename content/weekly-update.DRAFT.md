@@ -1,6 +1,6 @@
 ---
-week-of: 2026-12-11
-published-by: mwesolowski@axon.com
+week-of: 2026-12-18
+published-by: alarsh@axon.com
 ---
 
 # Program changes
@@ -8,15 +8,17 @@ published-by: mwesolowski@axon.com
 ## Training
 
 - Enabled Clickable Hyperlinks in Description, String, and TextArea Fields
-- Property Module
-    - Enabled RMS Mobile Property Module
-         - Enabled the ability to intake Property items for TRAINING only via the Axon Mobile App. Should not impact Production Property process
-    - Enabled ability to split property and track chain of custody for original and child items
-- GeoCoordinate Locations
-    - Ability to pin on the map for rural locations, mile markers etc. 
-- Case task Ordering
-     - Unused in Records, but will be used to some degree in Standards. 
 
+- Property Module
+  - Enabled RMS Mobile Property Module
+  - Enabled the ability to intake Property items for TRAINING only via the Axon Mobile App. Should not impact Production Property process
+  - Enabled ability to split property and track chain of custody for original and child items
+
+- GeoCoordinate Locations
+  - Ability to pin on the map for rural locations, mile markers etc.
+
+- Case task Ordering
+  - Unused in Records, but will be used to some degree in Standards.
 
 # Data Store
 
