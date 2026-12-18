@@ -5,20 +5,19 @@ published-by: alarsh@axon.com
 
 # Program changes
 
+## Production
+- Enabled Enhanced Flag Management - ability to add flags from within an incident or form 
+
 ## Training
+- Created multiple mock ups for Shooting Information section 
 
-- Enabled Clickable Hyperlinks in Description, String, and TextArea Fields
-
-- Property Module
-  - Enabled RMS Mobile Property Module
-  - Enabled the ability to intake Property items for TRAINING only via the Axon Mobile App. Should not impact Production Property process
-  - Enabled ability to split property and track chain of custody for original and child items
-
-- GeoCoordinate Locations
-  - Ability to pin on the map for rural locations, mile markers etc.
-
-- Case task Ordering
-  - Unused in Records, but will be used to some degree in Standards.
+## Feature Flags Reviewed 
+- Hyperlinks within specific form fields  - not activated
+- Split Property functions - activated in Training only
+- Property Intake, release etc from Mobile App - activated in training only
+- Geo Coordinates - ablity to place pin on map - testing before activating in Production
+- Case task ordering  - activated in Training - also in Standards
+- Enhanced flag management  - activted in Production 
 
 # Data Store
 
@@ -36,10 +35,10 @@ published-by: alarsh@axon.com
 
 ## Standards
 
-- UAT scheduled for Dec 14 and 15th.
+- UAT completed on Dec 14 and 15th
 
-- Command Hierarchy changes identified specifically around Force Review Unit
+- Multiple adjustments made to Use of Force, Vehicle Collision and Civilian Compliant forms 
 
-- Scheduling meeting with Traffic to review the Vehicle Collision form as well as go over workflows and permissions
+- Next meeting to focus on Personnel module and upcoming Training schedule 
 
-- Need to meet with OPS to finalize up Admin Inspection and Civilian Complaint form and review workflows and permissions
+- Outstanding questions regarding EIS module changes for Lt Chamberlain 

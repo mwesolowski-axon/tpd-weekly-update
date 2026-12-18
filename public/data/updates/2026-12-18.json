@@ -2,47 +2,75 @@
   "id": "2026-12-18",
   "weekOf": "2026-12-18",
   "title": "Axon Weekly Update",
-  "publishedAt": "2026-12-18T21:24:43.401Z",
+  "publishedAt": "2026-12-18T21:32:41.876Z",
   "publishedBy": "alarsh@axon.com",
   "sections": [
     {
-      "id": "0bbe9a20-29ba-492f-b34d-15985ce55c96",
+      "id": "4edad477-2e05-491e-8e93-19959b96ebb0",
       "title": "Program changes",
       "subsections": [
         {
-          "id": "5124e317-9fff-454b-ac8e-5ee84c55b38c",
+          "id": "eec07ee9-049a-4ea6-80a1-52886c832869",
+          "title": "Production",
+          "bullets": [
+            {
+              "id": "271925f4-0736-4e60-85d2-108a13dbf329",
+              "content": "<p>Enabled Enhanced Flag Management - ability to add flags from within an incident or form</p>"
+            }
+          ]
+        },
+        {
+          "id": "4098e999-e689-4668-b8ad-f6d63a82f0f6",
           "title": "Training",
           "bullets": [
             {
-              "id": "9ff0870b-4bd9-4515-b159-356a1bc56671",
-              "content": "<p>Enabled Clickable Hyperlinks in Description, String, and TextArea Fields</p>"
+              "id": "b671c77d-e7f9-4da2-a437-0413deaf1ff6",
+              "content": "<p>Created multiple mock ups for Shooting Information section</p>"
+            }
+          ]
+        },
+        {
+          "id": "f88a7d3e-526b-4881-9ad5-f0ad9bc240a8",
+          "title": "Feature Flags Reviewed",
+          "bullets": [
+            {
+              "id": "da12177f-6154-44c7-bf34-2b9f6b6f01fd",
+              "content": "<p>Hyperlinks within specific form fields  - not activated</p>"
             },
             {
-              "id": "98ef47f7-7509-4c47-8fee-22207970ef88",
-              "content": "<p>Property Module</p><ul><li>Enabled RMS Mobile Property Module</li><li>Enabled the ability to intake Property items for TRAINING only via the Axon Mobile App. Should not impact Production Property process</li><li>Enabled ability to split property and track chain of custody for original and child items</li></ul>"
+              "id": "2c7ec7e3-c02f-4a1b-87f4-8a409b9242cc",
+              "content": "<p>Split Property functions - activated in Training only</p>"
             },
             {
-              "id": "0eee9a5d-7182-4864-a21e-58ff6ea50599",
-              "content": "<p>GeoCoordinate Locations</p><ul><li>Ability to pin on the map for rural locations, mile markers etc.</li></ul>"
+              "id": "eb84d16e-cfe6-45b8-8f67-69dfe5a087da",
+              "content": "<p>Property Intake, release etc from Mobile App - activated in training only</p>"
             },
             {
-              "id": "b2286eae-8a19-44d1-8296-181aa236bcd0",
-              "content": "<p>Case task Ordering</p><ul><li>Unused in Records, but will be used to some degree in Standards.</li></ul>"
+              "id": "f9f4cad8-91c0-45a5-97c8-a70ad0b1e973",
+              "content": "<p>Geo Coordinates - ablity to place pin on map - testing before activating in Production</p>"
+            },
+            {
+              "id": "f0e2f56c-1821-49a5-8272-8ed8f5194481",
+              "content": "<p>Case task ordering  - activated in Training - also in Standards</p>"
+            },
+            {
+              "id": "24a16280-58b6-4b8e-ab16-6b1d59f71f89",
+              "content": "<p>Enhanced flag management  - activted in Production</p>"
             }
           ]
         }
       ]
     },
     {
-      "id": "01fc8c5a-b60f-4d7f-9ce1-09bf430df6b4",
+      "id": "50d603e0-c467-4eff-8d3d-3dc3bfc6f65b",
       "title": "Data Store",
       "subsections": [
         {
-          "id": "f51ef983-d5db-432f-8ed7-944e643b6f92",
+          "id": "0c1cad6b-8fe4-4f31-98d4-1de126c91c35",
           "title": "",
           "bullets": [
             {
-              "id": "28a56358-4064-4ae6-b5b3-7a208cc9094a",
+              "id": "116254f5-8f01-423d-ad5a-8a14a914adc8",
               "content": "<p>No New Update</p>"
             }
           ]
@@ -50,48 +78,48 @@
       ]
     },
     {
-      "id": "70dc97fa-2ac7-405d-9485-6349ba30ceee",
+      "id": "287bcc69-ef04-4862-b822-1258ca3feab9",
       "title": "Integrations/Conversions",
       "subsections": [
         {
-          "id": "4e5b24e6-584d-4aa7-a30d-4d824bba9867",
+          "id": "34157110-0917-4194-8358-12fca2357a9f",
           "title": "Warrants",
           "bullets": [
             {
-              "id": "5e3cb3c9-b855-46e7-8cec-b61375c390f9",
+              "id": "e5ccfaa2-7aa3-45e8-b223-49855887b56f",
               "content": "<p>No New Update</p>"
             }
           ]
         },
         {
-          "id": "1d473a05-577e-4dc4-bf12-b9d4b57dc9d1",
+          "id": "35245d95-be79-4312-946a-b057d2933a46",
           "title": "ATF/NESS Import",
           "bullets": [
             {
-              "id": "da732d3e-1db9-4c68-90f9-cd1bccd11b7c",
+              "id": "aca01287-14a6-41e9-b430-68690c43b172",
               "content": "<p>No New Update</p>"
             }
           ]
         },
         {
-          "id": "b230bece-e7d2-4dfd-a51b-2c7407c7d6cf",
+          "id": "ffb8d257-7fcd-4467-a778-ed66e8508c0d",
           "title": "Standards",
           "bullets": [
             {
-              "id": "d75b6de3-0554-4f2e-91b9-1811aed82259",
-              "content": "<p>UAT scheduled for Dec 14 and 15th.</p>"
+              "id": "1f2fb217-59cd-464d-a693-8c33a29998bb",
+              "content": "<p>UAT completed on Dec 14 and 15th</p>"
             },
             {
-              "id": "cd5ebceb-910a-4936-8219-5ebf33b43285",
-              "content": "<p>Command Hierarchy changes identified specifically around Force Review Unit</p>"
+              "id": "ea5e2822-8195-4e2a-81bc-92f6a36aeb3a",
+              "content": "<p>Multiple adjustments made to Use of Force, Vehicle Collision and Civilian Compliant forms</p>"
             },
             {
-              "id": "31984bb1-10ad-4c8b-8be7-0dad5606cddf",
-              "content": "<p>Scheduling meeting with Traffic to review the Vehicle Collision form as well as go over workflows and permissions</p>"
+              "id": "e17038aa-988f-4c87-b6e3-171fbbb7015a",
+              "content": "<p>Next meeting to focus on Personnel module and upcoming Training schedule</p>"
             },
             {
-              "id": "b607d879-58fb-41b5-a354-4e912d634a90",
-              "content": "<p>Need to meet with OPS to finalize up Admin Inspection and Civilian Complaint form and review workflows and permissions</p>"
+              "id": "82924d1f-b8f8-4f2a-8888-7eb9ca656c65",
+              "content": "<p>Outstanding questions regarding EIS module changes for Lt Chamberlain</p>"
             }
           ]
         }
